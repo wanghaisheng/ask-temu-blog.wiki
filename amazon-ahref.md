@@ -162,3 +162,112 @@ how to return items on amazon |   | 5.3K | about 3 hours
 what is amazon |   | 5.1K | about 13 hours
 what does renewed mean on amazon |   | 4.9K | 2 days
 when did amazon start |   | 4.9K | about 1 hour
+
+
+
+
+
+https://ahrefs.com/youtube-keyword-tool
+
+Keyword | Volume ↓
+-- | --
+amazon | 76K
+amazon fba | 28K
+amazon rainforest fire | 20K
+amazon prime | 12K
+amazon synod | 11K
+amazon fire stick | 10K
+amazon echo | 9.6K
+how to sell on amazon | 9.0K
+amazon flex | 8.3K
+amazon favorites | 7.2K
+amazon haul | 6.2K
+amazon wigs | 6.1K
+selling on amazon | 5.8K
+merch by amazon | 5.7K
+amazon rainforest | 5.2K
+amazon fba step by step | 5.1K
+amazon return box | 4.9K
+amazon fire | 4.7K
+amazon delivery driver | 4.2K
+amazon affiliate program | 4.1K
+amazon go | 3.9K
+amazon alexa | 3.5K
+amazon warehouse | 3.4K
+amazon news | 3.4K
+amazon prime video | 3.4K
+working at amazon | 3.3K
+amazon fba 2019 | 3.2K
+amazon new world | 3.2K
+amazon web services | 3.0K
+south park amazon | 2.9K
+amazon interview questions | 2.9K
+amazon echo meme | 2.9K
+amazon clothing haul | 2.9K
+amazon echo dot | 2.8K
+amazon fulfillment center | 2.6K
+amazon fire hd 8 | 2.6K
+amazon fresh | 2.5K
+the boys amazon | 2.5K
+amazon fire hd 10 | 2.5K
+amazon super bowl commercial 2019 | 2.4K
+amazon alexa commercial | 2.4K
+how to make money on amazon | 2.3K
+amazon mechanical turk | 2.3K
+amazon dupes | 2.3K
+how to return amazon items | 2.2K
+amazon prime day 2019 | 2.2K
+amazon must haves | 2.2K
+amazon interview | 2.2K
+amazon designer dupes | 2.2K
+amazon echo show 5 | 2.1K
+retail arbitrage amazon | 2.1K
+amazon fire stick 4k | 2.1K
+amazon dropshipping | 2.1K
+amazon credit card review | 2.1K
+amazon wig | 2.1K
+amazon new york | 2.1K
+amazon commercial | 2.1K
+amazon music | 2.1K
+aoc amazon | 2.0K
+amazon fba for beginners | 2.0K
+joe rogan amazon | 2.0K
+fba amazon tutorial | 2.0K
+dope or nope amazon | 1.9K
+john oliver amazon | 1.9K
+amazon locker | 1.9K
+amazon lord of the rings | 1.9K
+amazon prime movies | 1.9K
+amazon return pallets | 1.9K
+amazon fire tv | 1.8K
+amazon blimp | 1.8K
+amazon fires | 1.8K
+amazon fba product research | 1.8K
+amazon flex driver review | 1.7K
+amazon gadgets | 1.7K
+sell on amazon | 1.7K
+amazon associates program | 1.6K
+new world amazon | 1.6K
+amazon echo show | 1.6K
+jack ryan amazon | 1.6K
+best amazon products | 1.6K
+lord of the rings amazon | 1.6K
+amazon anti union video | 1.6K
+amazon drone delivery | 1.5K
+amazon seller | 1.5K
+amazon fire stick setup | 1.5K
+amazon women on the moon | 1.5K
+amazon warehouse job | 1.5K
+amazon ppc | 1.5K
+amazon river | 1.4K
+amazon business | 1.4K
+working at amazon warehouse | 1.4K
+amazon women | 1.3K
+amazon leadership principles | 1.3K
+amazon returns | 1.3K
+how to start selling on amazon | 1.3K
+amazon mystery box | 1.3K
+amazon prime day | 1.3K
+fba amazon | 1.3K
+amazon credit card | 1.3K
+amazon gift card | 1.3K
